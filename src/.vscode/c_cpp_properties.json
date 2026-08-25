@@ -1,0 +1,56 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/endo-pwri/opera_ws/devel/include/**",
+        "/opt/ros/melodic/include/**",
+        "/home/endo-pwri/catkin_ws/devel/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/canopen_402/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/canopen_chain_node/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/canopen_master/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/canopen_motor_node/include/**",
+        "/home/endo-pwri/opera_ws/src/dig_and_release/include/**",
+        "/home/endo-pwri/catkin_ws/src/elevation_mapping/elevation_mapping/include/**",
+        "/home/endo-pwri/opera_ws/src/com3_ros/excavator_com3_ros/include/**",
+        "/home/endo-pwri/catkin_ws/src/excavator_control/include/**",
+        "/home/endo-pwri/catkin_ws/src/excavator_manipulator_moveit_ikfast_plugin/include/**",
+        "/home/endo-pwri/catkin_ws/src/excavator_moveit_config/include/**",
+        "/home/endo-pwri/catkin_ws/src/filters/include/**",
+        "/home/endo-pwri/opera_ws/src/g2_publisher/include/**",
+        "/home/endo-pwri/opera_ws/src/g2_ros/include/**",
+        "/home/endo-pwri/opera_ws/src/autoware/gnss/include/**",
+        "/home/endo-pwri/catkin_ws/src/grid_map/grid_map_demos/include/**",
+        "/home/endo-pwri/opera_ws/src/hitachi_ros/include/**",
+        "/home/endo-pwri/catkin_ws/src/ic120_handler/include/**",
+        "/home/endo-pwri/opera_ws/src/industrial_core/industrial_robot_client/include/**",
+        "/home/endo-pwri/opera_ws/src/industrial_core/industrial_trajectory_filters/include/**",
+        "/home/endo-pwri/opera_ws/src/industrial_core/industrial_utils/include/**",
+        "/home/endo-pwri/opera_ws/src/internship_task/include/**",
+        "/home/endo-pwri/catkin_ws/src/kindr/include/**",
+        "/home/endo-pwri/catkin_ws/src/kindr_ros/kindr_ros/include/**",
+        "/home/endo-pwri/catkin_ws/src/kindr_ros/kindr_rviz_plugins/include/**",
+        "/home/endo-pwri/catkin_ws/src/kvaser_interface/include/**",
+        "/home/endo-pwri/catkin_ws/src/kindr_ros/multi_dof_joint_trajectory_rviz_plugins/include/**",
+        "/home/endo-pwri/opera_ws/src/ff_pid/include/**",
+        "/home/endo-pwri/opera_ws/src/industrial_core/simple_message/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/socketcan_bridge/include/**",
+        "/home/endo-pwri/opera_ws/src/ros_canopen/socketcan_interface/include/**",
+        "/home/endo-pwri/catkin_ws/src/traj_dig_calc/include/**",
+        "/home/endo-pwri/opera_ws/src/zx120_ros/zx120_control/include/**",
+        "/home/endo-pwri/opera_ws/src/zx120_ros/zx120_ikfast_plugin/include/**",
+        "/home/endo-pwri/opera_ws/src/zx120_ros/zx120_moveit_config/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
